@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.alifsapta23_glitch.twa",
-        "sha256_cert_fingerprints": ["6A:C3:CC:71:63:6C:BB:A1:3E:8D:46:6C:BB:3A:21:0F:AD:DD:1B:DE:F8:E5:C9:BC:94:33:17:67:E7:A1:5B:65"]
+        "sha256_cert_fingerprints": ["DE:7E:76:56:F1:17:E6:DF:15:9D:45:05:ED:E2:47:CE:79:C4:53:74:EE:9C:BE:A5:41:EA:F1:2D:1F:5B:F0:9A"]
       }
     }]
